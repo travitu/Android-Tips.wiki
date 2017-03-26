@@ -1,3 +1,10 @@
+## Summary
+クラスのインスタンスの書き込みや復元が可能なインターフェース。  
+独自クラスのメンバごと一時的に状態を保存したい場合などに使える。
+
+https://developer.android.com/reference/android/os/Parcelable.html
+
+## Example
 ### UserDataParcelable.java
 ```Java
 package com.example.parcelablesample;
@@ -91,3 +98,9 @@ public class MainActivity extends AppCompatActivity {
     }
 }
 ```
+
+#### 参考
+* http://y-anz-m.blogspot.jp/2010/03/androidparcelable.html
+* http://techbooster.jpn.org/andriod/application/7131/
+* http://d.hatena.ne.jp/sei10sa10/20110807/1312728208
+* http://tech-blog.fancs.com/entry/%3Fp%3D4459

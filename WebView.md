@@ -1,5 +1,5 @@
 ### JavaからWebView内のJavascriptメソッドを呼び出し、戻り値を受け取る & webView内のjavascriptからJavaのメソッドを呼び出す実装例
-
+* Java
 ```Java
 public class MainActivity extends AppCompatActivity {
 
@@ -86,5 +86,30 @@ public class MainActivity extends AppCompatActivity {
         });
     }
 }
+
+```
+
+* html
+```Html
+<!DOCTYPE html>
+<html>
+<head>
+	<title>travitu test site/webview & javascript test</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<script type="text/javascript">
+	function doSomething() {
+		<!-- アプリ側で定義したメソッドへのアクセス -->
+		android.doSomething("Did called from html.");
+	}
+	function getJsonString() {
+		return "{\"intValue\" : 12345, \"stringValue\" : \"sample value\"}";
+	}
+</script>
+</head>
+<body>
+	<H2>A sample of a test that invokes the javascript method on webview and recieves the return value on the Native side.</H2>
+	<button onclick="doSomething()">doSomething</botton>
+</body>
+</html>
 
 ```

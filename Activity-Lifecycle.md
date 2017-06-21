@@ -9,7 +9,7 @@ onResume
 ↓
 [Activity Running]
 ↓
-onPoase
+onPause
 ↓
 onStop
 ↓
@@ -20,7 +20,7 @@ onDestroy
 onCreateは必ず実装する。
 onCreateの間に作成したバックグラウンドスレッド、または正常に閉じないとメモリリークを起こす可能性のある長時間使用するリソースが含まれている場合は、onDestoryの間にそれらを破棄する必要がある。例外は、onCreate内からfinishを呼び出してアクティビティを破棄する場合、システムは他のライフサイクルのメソッドを呼ぶことなく、すぐにonDestroyを呼び出す。
 
-### onPuase
+### onPause
 Android7.0以降はonPauseが呼ばれた場合でもマルチウィンドウモードで実行される可能性がある。
 onPuase内では、DBへの書き込みなどCPUに高負荷のかかる処理は避ける。次のアクティビティへの表示遷移が遅れる可能性がある。代わりにonStopメソッドで高負荷処理を行う。
 
